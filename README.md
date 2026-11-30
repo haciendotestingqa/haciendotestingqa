@@ -43,7 +43,7 @@
 
 <br>
 
-<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f680.svg" width="20" height="20" alt="" /> <strong>Independent lab:</strong> [SmartShop Lab](https://github.com/haciendotestingqa) — omnichannel e-commerce + AI assistant (web + mobile), Playwright, Maestro, Pact, K6, and AI quality scripts.
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f680.svg" width="20" height="20" alt="" /> <strong>Independent lab:</strong> [SmartShop Lab](https://github.com/haciendotestingqa/SmartShopLab) — omnichannel e-commerce + AI assistant (web + mobile), Playwright, Maestro, Pact, K6, and AI quality scripts.
 
 <br>
 
