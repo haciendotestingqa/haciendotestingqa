@@ -12,9 +12,7 @@
 
 ### AI QA Automation Engineer & SDET | AI Testing & LLM Evaluation | Playwright · Maestro · K6 · Pact | API, Web & Mobile Testing | C1 English
 
-<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2728.svg" width="18" height="18" alt="" /> *Analytical mind = Errors in sight !*
-
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=24&pause=1000&color=FF78C6&center=true&vCenter=true&width=980&height=42&lines=AI+QA+Automation+%26+SDET+%7C+Web+%26+Mobile+E2E+%7C+API+%26+Contract+%7C+Cursor+%2B+MCP+%2B+Skills" alt="intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=24&pause=1000&color=FF78C6&center=true&vCenter=true&width=980&height=42&lines=Analytical+mind+%3D+Errors+in+sight+%21%3BAI-assisted+QA%3A+LLM+evaluation%2C+accuracy+%26+hallucination+checks%3BCursor+%2B+MCP+agents%2C+always+under+human+review" alt="intro" />
 
 </div>
 
