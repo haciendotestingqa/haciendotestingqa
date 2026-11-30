@@ -94,6 +94,20 @@
   <a href="https://cursor.com/"><img src="https://badgen.net/badge/Cursor/AI%20IDE/111827?icon=cursor&amp;scale=1.7&amp;labelColor=111827" alt="Cursor IDE" /></a>
 </p>
 
+<p align="center">
+  <a href="https://www.testmo.net/"><img src="https://badgen.net/badge/Testmo/Test%20management/4B5563?scale=1.7&amp;labelColor=4B5563" alt="Testmo" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.freshworks.com/freshdesk/"><img src="https://badgen.net/badge/Freshdesk/Tickets/2BB24C?scale=1.7&amp;labelColor=2BB24C" alt="Freshdesk" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.notion.so/"><img src="https://badgen.net/badge/Notion/Docs/111827?icon=notion&amp;scale=1.7&amp;labelColor=111827" alt="Notion" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.figma.com/"><img src="https://badgen.net/badge/Figma/UI%20UX/F24E1E?icon=figma&amp;scale=1.7&amp;labelColor=F24E1E" alt="Figma" /></a>
+  &nbsp;&nbsp;
+  <a href="https://analytics.google.com/"><img src="https://badgen.net/badge/Google%20Analytics/Tracking/E37400?icon=googleanalytics&amp;scale=1.7&amp;labelColor=E37400" alt="Google Analytics" /></a>
+  &nbsp;&nbsp;
+  <a href="https://tagmanager.google.com/"><img src="https://badgen.net/badge/Google%20Tag%20Manager/Events/246FDB?icon=googletagmanager&amp;scale=1.7&amp;labelColor=246FDB" alt="Google Tag Manager" /></a>
+</p>
+
 ---
 
 <!-- Footer wave: Capsule Render — gradient aligned with banner (gold/yellow → magenta/pink). -->
