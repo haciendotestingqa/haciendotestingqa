@@ -10,7 +10,7 @@
 
 # <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f44b.svg" width="28" height="28" alt="Wave" /> Hi, I'm Veronica Romero
 
-### AI QA Automation Engineer & SDET | Manual · Automation · AI Quality · Web & Mobile (Android / iOS) · API & Contract | Playwright · Maestro · K6 · Pact | Cursor, MCP & Skills | C1 English
+### AI QA Automation Engineer & SDET | AI Testing & LLM Evaluation | Playwright · Maestro · K6 · Pact | API, Web & Mobile Testing | C1 English
 
 <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2728.svg" width="18" height="18" alt="" /> *Analytical mind = Errors in sight !*
 
