@@ -84,9 +84,6 @@
   <a href="https://pact.io/"><img src="assets/logos/pact.png" width="48" height="48" alt="Pact" title="Pact" style="vertical-align: middle;" /></a>
   <a href="https://www.usebruno.com/"><img src="https://cdn.simpleicons.org/bruno/F97316" width="48" height="48" alt="Bruno API client" title="Bruno API client" style="vertical-align: middle;" /></a>
   <a href="https://www.atlassian.com/software/jira"><img src="https://cdn.simpleicons.org/jira/0052CC" width="48" height="48" alt="Jira" title="Jira" style="vertical-align: middle;" /></a>
-</p>
-
-<p align="center">
   <a href="https://cursor.com/"><img src="https://cdn.simpleicons.org/cursor/6B7280" width="48" height="48" alt="Cursor IDE" title="Cursor IDE" style="vertical-align: middle;" /></a>
   <a href="https://www.testmo.net/"><img src="assets/logos/testmo.png" width="48" height="48" alt="Testmo" title="Testmo" style="vertical-align: middle;" /></a>
   <a href="https://www.freshworks.com/freshdesk/"><img src="assets/logos/freshdesk.svg" width="48" height="48" alt="Freshdesk" title="Freshdesk" style="vertical-align: middle;" /></a>
