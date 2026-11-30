@@ -77,35 +77,23 @@
 </p>
 
 <p align="center">
-  <a href="https://www.postman.com/"><img src="https://badgen.net/badge/Postman/API/FF6C37?icon=postman&amp;scale=1.7&amp;labelColor=FF6C37" alt="Postman" /></a>
-  &nbsp;&nbsp;
-  <a href="https://playwright.dev/"><img src="https://badgen.net/badge/Playwright/E2E/2EAD33?icon=playwright&amp;scale=1.7&amp;labelColor=2EAD33" alt="Playwright" /></a>
-  &nbsp;&nbsp;
-  <a href="https://maestro.dev/"><img src="https://badgen.net/badge/Maestro/E2E/7C3AED?icon=maestro&amp;scale=1.7&amp;labelColor=7C3AED" alt="Maestro" /></a>
-  &nbsp;&nbsp;
-  <a href="https://k6.io/"><img src="https://badgen.net/badge/K6/Performance/7D64FF?icon=k6&amp;scale=1.7&amp;labelColor=7D64FF" alt="K6" /></a>
-  &nbsp;&nbsp;
-  <a href="https://pact.io/"><img src="https://badgen.net/badge/Pact/Contracts/C2185B?icon=pact&amp;scale=1.7&amp;labelColor=C2185B" alt="Pact" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.usebruno.com/"><img src="https://badgen.net/badge/Bruno/API/F97316?icon=bruno&amp;scale=1.7&amp;labelColor=F97316" alt="Bruno API client" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.atlassian.com/software/jira"><img src="https://badgen.net/badge/Jira/Boards/0052CC?icon=jira&amp;scale=1.7&amp;labelColor=0052CC" alt="Jira" /></a>
-  &nbsp;&nbsp;
-  <a href="https://cursor.com/"><img src="https://badgen.net/badge/Cursor/AI%20IDE/111827?icon=cursor&amp;scale=1.7&amp;labelColor=111827" alt="Cursor IDE" /></a>
+  <a href="https://www.postman.com/"><img src="https://cdn.simpleicons.org/postman/FF6C37" width="48" height="48" alt="Postman" title="Postman" style="vertical-align: middle;" /></a>
+  <a href="https://playwright.dev/"><img src="assets/logos/playwright.svg" width="48" height="48" alt="Playwright" title="Playwright" style="vertical-align: middle;" /></a>
+  <a href="https://maestro.dev/"><img src="assets/logos/maestro.svg" width="48" height="48" alt="Maestro" title="Maestro" style="vertical-align: middle;" /></a>
+  <a href="https://k6.io/"><img src="https://cdn.simpleicons.org/k6/7D64FF" width="48" height="48" alt="K6" title="K6" style="vertical-align: middle;" /></a>
+  <a href="https://pact.io/"><img src="assets/logos/pact.png" width="48" height="48" alt="Pact" title="Pact" style="vertical-align: middle;" /></a>
+  <a href="https://www.usebruno.com/"><img src="https://cdn.simpleicons.org/bruno/F97316" width="48" height="48" alt="Bruno API client" title="Bruno API client" style="vertical-align: middle;" /></a>
+  <a href="https://www.atlassian.com/software/jira"><img src="https://cdn.simpleicons.org/jira/0052CC" width="48" height="48" alt="Jira" title="Jira" style="vertical-align: middle;" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.testmo.net/"><img src="https://badgen.net/badge/Testmo/Test%20management/4B5563?scale=1.7&amp;labelColor=4B5563" alt="Testmo" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.freshworks.com/freshdesk/"><img src="https://badgen.net/badge/Freshdesk/Tickets/2BB24C?scale=1.7&amp;labelColor=2BB24C" alt="Freshdesk" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.notion.so/"><img src="https://badgen.net/badge/Notion/Docs/111827?icon=notion&amp;scale=1.7&amp;labelColor=111827" alt="Notion" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.figma.com/"><img src="https://badgen.net/badge/Figma/UI%20UX/F24E1E?icon=figma&amp;scale=1.7&amp;labelColor=F24E1E" alt="Figma" /></a>
-  &nbsp;&nbsp;
-  <a href="https://analytics.google.com/"><img src="https://badgen.net/badge/Google%20Analytics/Tracking/E37400?icon=googleanalytics&amp;scale=1.7&amp;labelColor=E37400" alt="Google Analytics" /></a>
-  &nbsp;&nbsp;
-  <a href="https://tagmanager.google.com/"><img src="https://badgen.net/badge/Google%20Tag%20Manager/Events/246FDB?icon=googletagmanager&amp;scale=1.7&amp;labelColor=246FDB" alt="Google Tag Manager" /></a>
+  <a href="https://cursor.com/"><img src="https://cdn.simpleicons.org/cursor/6B7280" width="48" height="48" alt="Cursor IDE" title="Cursor IDE" style="vertical-align: middle;" /></a>
+  <a href="https://www.testmo.net/"><img src="assets/logos/testmo.png" width="48" height="48" alt="Testmo" title="Testmo" style="vertical-align: middle;" /></a>
+  <a href="https://www.freshworks.com/freshdesk/"><img src="assets/logos/freshdesk.svg" width="48" height="48" alt="Freshdesk" title="Freshdesk" style="vertical-align: middle;" /></a>
+  <a href="https://www.notion.so/"><img src="https://cdn.simpleicons.org/notion/6B7280" width="48" height="48" alt="Notion" title="Notion" style="vertical-align: middle;" /></a>
+  <a href="https://www.figma.com/"><img src="https://cdn.simpleicons.org/figma/F24E1E" width="48" height="48" alt="Figma" title="Figma" style="vertical-align: middle;" /></a>
+  <a href="https://analytics.google.com/"><img src="https://cdn.simpleicons.org/googleanalytics/E37400" width="48" height="48" alt="Google Analytics" title="Google Analytics" style="vertical-align: middle;" /></a>
+  <a href="https://tagmanager.google.com/"><img src="https://cdn.simpleicons.org/googletagmanager/246FDB" width="48" height="48" alt="Google Tag Manager" title="Google Tag Manager" style="vertical-align: middle;" /></a>
 </p>
 
 ---
